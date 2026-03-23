@@ -4,11 +4,11 @@ A production-quality forecast monitoring application for UK wind power generatio
 
 ## Video Demo
 
-[]
+[https://youtu.be/lpItbJ5JOqU]
 
-## Download
+## Live Deployment
 
-[]
+[https://wind-forecast-monitor-alpha.vercel.app/]
 
 ---
 
